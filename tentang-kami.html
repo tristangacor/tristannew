@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beranda - jual beli musang</title>
+</head>
+<body>
+      <header>
+        <img src="image.png" alt="logo" width="50">
+        <nav>
+            <a href="index.html">Beranda</a>
+            <a href="produk.html">Produk</a>
+            <a href="tentang-kami.html">Tentang Kami</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Kontak kami</h1>
+        <p>hubungi kami untuk informasi lebih lanjut.</p>
+        <a href="produk.html">lihat produk kami</a>
+
+        <h2>Alamat</h2>
+        <p>Jl. Contoh Alamat No. 123, Kota Contoh, Negara Contoh</p>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15864.603093562744!2d106.94766634762775!3d-6.24385218882435!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e698da73e19173d%3A0xcf7a6191bed86154!2sWarung%20Steak%20dan%20mie%20ayam%20Novsan!5e0!3m2!1sid!2sid!4v1796286874631!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
+        <section>
+            <h2>formulir aduan</h2>
+            <p>Silakan isi formulir di bawah ini untuk mengirimkan aduan atau pertanyaan Anda.</p>
+            <form action="#" method="post">
+                <label for="nama">Nama:</label>
+                <input type="text" id="nama" name="nama" required><br><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="pesan">Pesan:</label>
+                <textarea id="pesan" name="pesan" required></textarea><br><br>
+
+                <button type="submit">Kirim Aduan</button>
+            </form>
+
+            <p>
+                <fieldset>
+                    <legend>masalah produk</legend>
+                    <input type="radio" id="produk1" name="produk">
+                    <label for="produk1">Produk bermasalah</label><br>
+                    <input type="radio" id="produk2" name="produk">
+                    <label for="produk2">Produk tidak sesuai</label><br>
+                    <input type="radio" id="produk3" name="produk">
+                    <label for="produk3">Lainnya</label><br>
+                    </fieldset>
+            </p>
+
+            <p>
+                <fieldset>
+                    <legend>jenis aduan</legend>
+                    <input type="checkbox" id="layanan1" name="layanan">
+                    <label for="layanan1">Layanan lambat</label><br>
+                    <input type="checkbox" id="layanan2" name="layanan">
+                    <label for="layanan2">Kurangnya bantuan</label><br>
+                    <input type="checkbox" id="layanan3" name="layanan">
+                    <label for="layanan3">Lainnya</label><br>
+                </fieldset>
+            </p>
+
+            <p>
+                <label for="prioritas">Prioritas Aduan:</label>
+                <select id="prioritas" name="prioritas">
+                    <option value="tinggi">Tinggi</option>
+                    <option value="sedang">Sedang</option>
+                    <option value="rendah">Rendah</option>
+                </select>
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Toko Kami. All rights reserved.</p>
+    </footer>
+</body>
+</html>
